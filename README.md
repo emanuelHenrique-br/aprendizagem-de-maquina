@@ -82,10 +82,17 @@ No estudo temporal, a chave `id_delegacia + id` foi adotada pelo grupo e ainda d
 
 A previsão temporal é de **um mês à frente**, usando observações anteriores disponíveis antes de cada previsão. Não representa previsão antecipada de seis meses. Os resultados descrevem registros administrativos, sem estimar prevalência real, risco individual ou causalidade. Não há sistema de alertas validado nem avaliação de falsos alarmes.
 
-## Créditos
+## Outros projetos do portfólio
+
+- [Doceria Divina](https://github.com/emanuelHenrique-br/LojaDocesFullStack): interface, API de pedidos e PostgreSQL.
+- [Consulta de produtos](https://github.com/emanuelHenrique-br/desafioProdutos): Node.js, MySQL e testes.
+- [Two Sum com TDD](https://github.com/emanuelHenrique-br/Two-Sum): ciclo Red, Green e Refactor em C.
+- [Fundamentos de computação](https://github.com/emanuelHenrique-br/projetos): estruturas de dados, Java e busca clássica em IA.
+
+## Créditos dos trabalhos
 
 O trabalho de violência de gênero foi desenvolvido coletivamente. Créditos explicitados no material original: **Emanuel Almeida — engenharia de dados; Pedro — métricas e testes**, com participação dos demais integrantes do grupo. As revisões de organização e avaliação preservam essa autoria coletiva.
 
 ## Organização
 
-Os dois notebooks e este README são os arquivos de apresentação. Backups locais (`originais/`) e evidências temporárias de revisão (`.codex-review/`) são ignorados pelo Git. 
+Os dois notebooks e este README são os arquivos de apresentação. Backups locais (`originais/`) e evidências temporárias de revisão (`.codex-review/`) são ignorados pelo Git.
