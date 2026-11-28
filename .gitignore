@@ -1,0 +1,6 @@
+.codex-review/
+originais/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.pyc
